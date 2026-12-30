@@ -1,7 +1,7 @@
 +++
 title = "Death of Saas"
 date = "2026-11-11T18:34:55+07:00"
-draft = true
+draft = false
 categories = []
 description = ""
 showFullContent = false
@@ -32,3 +32,7 @@ Operating a gym member portal just got harder, and a singular gym probably doesn
 Maybe that person will charge the gym x dollars per member to recoup its cost of operations.
 
 In other words you need a SaaS.
+
+It seems crazy that while AI reduced (maybe!) the cost of building an app, it has certainly increased the cost of running the app -- so I don't see Saas-pocalypse, I see a small blimp in SaaS companies due to companies cancelling subscriptions and building their own thing. 
+
+But very quickly, those same companies will realize that running the app is hard, and it'll be better to pay someone else to do it. 
