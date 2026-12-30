@@ -45,9 +45,11 @@ What this "might" mean is that the appetite for other spend in the organization 
 
 If banks like Standard Chartered (who I use to work for) are shutting down their online banking apps -- it doesn't bode well for 2027. 
 
-Personally, because the world now relies on "cashless" (which just means phone-ful), your personal life doesn't operate if things go down. I experienced this while driving from Singapore to KL with my electric car, chargers are all app based, and if the app is down then you don't get to charge your car.
+Personally, because the world now relies on "cashless" (which just means phone-ful), your personal life doesn't operate if things go down. I experienced this while driving from Singapore to KL with my electric car, chargers are all app based, and if the app is down then you don't get to charge your car. I also remember getting stuck at the coffee shop because my banks app was down and I didn't have cash for $2 cup of Kopi.
 
-So personally (at least for 2027), you probably want 2 backup bank accounts and backup of anything you need in real time, including things like your password manager!! Yes, having your passwords in more than one password manager increases the attack surface, but it also reduces the likelihood of you being without access to your passwords -- trade-offs.
+At least for 2027, you probably want 2 backups for anything you deem critical, like bank accounts for paying and password managers. Yes, having your passwords in more than one password manager increases the attack surface, but it also reduces the likelihood of you being without access to your passwords -- trade-offs.
+
+It probably isn't going to help if the merchant's bank is down -- which simply means carrying cash may become fashionable again in 2027.
 
 ## We'll all sing kumbaya in 2028
 
